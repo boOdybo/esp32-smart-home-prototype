@@ -4,7 +4,7 @@
 
 A multi-sensor home-automation prototype that explores how one ESP32 can coordinate distributed I/O, sensor acquisition and relay-state management through a local browser interface.
 
-[Explore the offline demo](docs/index.html) · [Firmware](smart_home/smart_home.ino) · [Hardware configuration](smart_home/config.h)
+[Open the interactive browser preview →](https://boodybo.github.io/esp32-smart-home-prototype/) · [Firmware](smart_home/smart_home.ino) · [Hardware configuration](smart_home/config.h)
 
 > **Scope:** Educational prototype for isolated low-voltage bench use only. The browser demo is an offline interface preview, not the controller. This project is not a certified appliance, security system, gas or smoke detector.
 
