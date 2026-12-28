@@ -28,7 +28,7 @@ A multi-sensor home-automation prototype that explores how one ESP32 can coordin
 Sensor acquisition, automation and browser broadcasting are separate tasks sharing firmware state. The offline preview displays a layout without live relay controls.
 
 ```mermaid
-flowchart LR
+flowchart TD
     A["MQ5 / DHT22 / LDR / ultrasonic"]:::input
     B["Sensor acquisition task"]:::logic
     C["Shared sensor / relay state"]:::data
